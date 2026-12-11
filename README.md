@@ -61,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0268-missing-number](https://github.com/saloni243/100-Days-Leetcode-Challenge/tree/master/0268-missing-number) |
 | [0069-sqrtx](https://github.com/saloni243/100-Days-Leetcode-Challenge/tree/master/0069-sqrtx) |
+| [0002-add-two-numbers](https://github.com/saloni243/100-Days-Leetcode-Challenge/tree/master/0002-add-two-numbers) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -95,4 +96,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/saloni243/100-Days-Leetcode-Challenge/tree/master/0069-sqrtx) |
+## Linked List
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/saloni243/100-Days-Leetcode-Challenge/tree/master/0002-add-two-numbers) |
+## Recursion
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/saloni243/100-Days-Leetcode-Challenge/tree/master/0002-add-two-numbers) |
 <!---LeetCode Topics End-->
