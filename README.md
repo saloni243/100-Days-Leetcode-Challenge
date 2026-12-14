@@ -77,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0075-sort-colors](https://github.com/saloni243/100-Days-Leetcode-Challenge/tree/master/0075-sort-colors) |
 | [0344-reverse-string](https://github.com/saloni243/100-Days-Leetcode-Challenge/tree/master/0344-reverse-string) |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/saloni243/100-Days-Leetcode-Challenge/tree/master/0019-remove-nth-node-from-end-of-list) |
 ## Quicksort
 |  |
 | ------- |
@@ -102,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/saloni243/100-Days-Leetcode-Challenge/tree/master/0002-add-two-numbers) |
 | [0328-odd-even-linked-list](https://github.com/saloni243/100-Days-Leetcode-Challenge/tree/master/0328-odd-even-linked-list) |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/saloni243/100-Days-Leetcode-Challenge/tree/master/0019-remove-nth-node-from-end-of-list) |
 ## Recursion
 |  |
 | ------- |
