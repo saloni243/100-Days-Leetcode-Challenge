@@ -84,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0160-intersection-of-two-linked-lists](https://github.com/saloni243/100-Days-Leetcode-Challenge/tree/master/0160-intersection-of-two-linked-lists) |
 | [0876-middle-of-the-linked-list](https://github.com/saloni243/100-Days-Leetcode-Challenge/tree/master/0876-middle-of-the-linked-list) |
 | [0141-linked-list-cycle](https://github.com/saloni243/100-Days-Leetcode-Challenge/tree/master/0141-linked-list-cycle) |
+| [2095-delete-the-middle-node-of-a-linked-list](https://github.com/saloni243/100-Days-Leetcode-Challenge/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 ## Quicksort
 |  |
 | ------- |
@@ -115,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0160-intersection-of-two-linked-lists](https://github.com/saloni243/100-Days-Leetcode-Challenge/tree/master/0160-intersection-of-two-linked-lists) |
 | [0876-middle-of-the-linked-list](https://github.com/saloni243/100-Days-Leetcode-Challenge/tree/master/0876-middle-of-the-linked-list) |
 | [0141-linked-list-cycle](https://github.com/saloni243/100-Days-Leetcode-Challenge/tree/master/0141-linked-list-cycle) |
+| [2095-delete-the-middle-node-of-a-linked-list](https://github.com/saloni243/100-Days-Leetcode-Challenge/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 ## Recursion
 |  |
 | ------- |
