@@ -81,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0019-remove-nth-node-from-end-of-list](https://github.com/saloni243/100-Days-Leetcode-Challenge/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0234-palindrome-linked-list](https://github.com/saloni243/100-Days-Leetcode-Challenge/tree/master/0234-palindrome-linked-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/saloni243/100-Days-Leetcode-Challenge/tree/master/0160-intersection-of-two-linked-lists) |
+| [0876-middle-of-the-linked-list](https://github.com/saloni243/100-Days-Leetcode-Challenge/tree/master/0876-middle-of-the-linked-list) |
 ## Quicksort
 |  |
 | ------- |
@@ -110,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0234-palindrome-linked-list](https://github.com/saloni243/100-Days-Leetcode-Challenge/tree/master/0234-palindrome-linked-list) |
 | [0206-reverse-linked-list](https://github.com/saloni243/100-Days-Leetcode-Challenge/tree/master/0206-reverse-linked-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/saloni243/100-Days-Leetcode-Challenge/tree/master/0160-intersection-of-two-linked-lists) |
+| [0876-middle-of-the-linked-list](https://github.com/saloni243/100-Days-Leetcode-Challenge/tree/master/0876-middle-of-the-linked-list) |
 ## Recursion
 |  |
 | ------- |
