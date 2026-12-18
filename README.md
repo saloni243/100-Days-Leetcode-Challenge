@@ -87,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/saloni243/100-Days-Leetcode-Challenge/tree/master/0141-linked-list-cycle) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/saloni243/100-Days-Leetcode-Challenge/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [0142-linked-list-cycle-ii](https://github.com/saloni243/100-Days-Leetcode-Challenge/tree/master/0142-linked-list-cycle-ii) |
+| [0061-rotate-list](https://github.com/saloni243/100-Days-Leetcode-Challenge/tree/master/0061-rotate-list) |
 ## Quicksort
 |  |
 | ------- |
@@ -120,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/saloni243/100-Days-Leetcode-Challenge/tree/master/0141-linked-list-cycle) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/saloni243/100-Days-Leetcode-Challenge/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [0142-linked-list-cycle-ii](https://github.com/saloni243/100-Days-Leetcode-Challenge/tree/master/0142-linked-list-cycle-ii) |
+| [0061-rotate-list](https://github.com/saloni243/100-Days-Leetcode-Challenge/tree/master/0061-rotate-list) |
 ## Recursion
 |  |
 | ------- |
