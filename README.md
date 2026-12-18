@@ -122,12 +122,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/saloni243/100-Days-Leetcode-Challenge/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [0142-linked-list-cycle-ii](https://github.com/saloni243/100-Days-Leetcode-Challenge/tree/master/0142-linked-list-cycle-ii) |
 | [0061-rotate-list](https://github.com/saloni243/100-Days-Leetcode-Challenge/tree/master/0061-rotate-list) |
+| [0021-merge-two-sorted-lists](https://github.com/saloni243/100-Days-Leetcode-Challenge/tree/master/0021-merge-two-sorted-lists) |
 ## Recursion
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/saloni243/100-Days-Leetcode-Challenge/tree/master/0002-add-two-numbers) |
 | [0234-palindrome-linked-list](https://github.com/saloni243/100-Days-Leetcode-Challenge/tree/master/0234-palindrome-linked-list) |
 | [0206-reverse-linked-list](https://github.com/saloni243/100-Days-Leetcode-Challenge/tree/master/0206-reverse-linked-list) |
+| [0021-merge-two-sorted-lists](https://github.com/saloni243/100-Days-Leetcode-Challenge/tree/master/0021-merge-two-sorted-lists) |
 ## Stack
 |  |
 | ------- |
