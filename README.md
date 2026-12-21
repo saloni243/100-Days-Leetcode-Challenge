@@ -66,11 +66,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/saloni243/100-Days-Leetcode-Challenge/tree/master/0069-sqrtx) |
 | [0002-add-two-numbers](https://github.com/saloni243/100-Days-Leetcode-Challenge/tree/master/0002-add-two-numbers) |
 | [0507-perfect-number](https://github.com/saloni243/100-Days-Leetcode-Challenge/tree/master/0507-perfect-number) |
+| [0231-power-of-two](https://github.com/saloni243/100-Days-Leetcode-Challenge/tree/master/0231-power-of-two) |
 ## Bit Manipulation
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/saloni243/100-Days-Leetcode-Challenge/tree/master/0268-missing-number) |
 | [0136-single-number](https://github.com/saloni243/100-Days-Leetcode-Challenge/tree/master/0136-single-number) |
+| [0231-power-of-two](https://github.com/saloni243/100-Days-Leetcode-Challenge/tree/master/0231-power-of-two) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -130,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0234-palindrome-linked-list](https://github.com/saloni243/100-Days-Leetcode-Challenge/tree/master/0234-palindrome-linked-list) |
 | [0206-reverse-linked-list](https://github.com/saloni243/100-Days-Leetcode-Challenge/tree/master/0206-reverse-linked-list) |
 | [0021-merge-two-sorted-lists](https://github.com/saloni243/100-Days-Leetcode-Challenge/tree/master/0021-merge-two-sorted-lists) |
+| [0231-power-of-two](https://github.com/saloni243/100-Days-Leetcode-Challenge/tree/master/0231-power-of-two) |
 ## Stack
 |  |
 | ------- |
