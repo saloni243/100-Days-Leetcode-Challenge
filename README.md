@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0875-koko-eating-bananas](https://github.com/saloni243/100-Days-Leetcode-Challenge/tree/master/0875-koko-eating-bananas) |
 | [1539-kth-missing-positive-number](https://github.com/saloni243/100-Days-Leetcode-Challenge/tree/master/1539-kth-missing-positive-number) |
 | [0078-subsets](https://github.com/saloni243/100-Days-Leetcode-Challenge/tree/master/0078-subsets) |
+| [0283-move-zeroes](https://github.com/saloni243/100-Days-Leetcode-Challenge/tree/master/0283-move-zeroes) |
 ## Binary Search
 |  |
 | ------- |
@@ -94,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/saloni243/100-Days-Leetcode-Challenge/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [0142-linked-list-cycle-ii](https://github.com/saloni243/100-Days-Leetcode-Challenge/tree/master/0142-linked-list-cycle-ii) |
 | [0061-rotate-list](https://github.com/saloni243/100-Days-Leetcode-Challenge/tree/master/0061-rotate-list) |
+| [0283-move-zeroes](https://github.com/saloni243/100-Days-Leetcode-Challenge/tree/master/0283-move-zeroes) |
 ## Quicksort
 |  |
 | ------- |
