@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/saloni243/100-Days-Leetcode-Challenge/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [0875-koko-eating-bananas](https://github.com/saloni243/100-Days-Leetcode-Challenge/tree/master/0875-koko-eating-bananas) |
 | [1539-kth-missing-positive-number](https://github.com/saloni243/100-Days-Leetcode-Challenge/tree/master/1539-kth-missing-positive-number) |
+| [0078-subsets](https://github.com/saloni243/100-Days-Leetcode-Challenge/tree/master/0078-subsets) |
 ## Binary Search
 |  |
 | ------- |
@@ -75,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/saloni243/100-Days-Leetcode-Challenge/tree/master/0231-power-of-two) |
 | [0191-number-of-1-bits](https://github.com/saloni243/100-Days-Leetcode-Challenge/tree/master/0191-number-of-1-bits) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/saloni243/100-Days-Leetcode-Challenge/tree/master/2220-minimum-bit-flips-to-convert-number) |
+| [0078-subsets](https://github.com/saloni243/100-Days-Leetcode-Challenge/tree/master/0078-subsets) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -145,4 +147,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0141-linked-list-cycle](https://github.com/saloni243/100-Days-Leetcode-Challenge/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/saloni243/100-Days-Leetcode-Challenge/tree/master/0142-linked-list-cycle-ii) |
+## Backtracking
+|  |
+| ------- |
+| [0078-subsets](https://github.com/saloni243/100-Days-Leetcode-Challenge/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
